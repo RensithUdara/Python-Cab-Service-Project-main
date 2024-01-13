@@ -1,4 +1,5 @@
 # Vehicle categories
+import utils.session
 vehicles = {
     "AC Cars": ["ACC1-HONDA", "ACC2-AUDI", "ACC3-HYUNDAI", "ACC4-BMW"],
     "Non-AC Cars": ["NACC1-SUZUKI", "NACC2-SUZUKI", "NACC3-TATA"],
